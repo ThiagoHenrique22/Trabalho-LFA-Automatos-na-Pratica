@@ -1,0 +1,68 @@
+# Testes extras: outras ERs, para mostrar que a ferramenta é geral
+ER a*
+ε aceita
+a aceita
+aaaa aceita
+b rejeita
+ab rejeita
+
+ER (ab)*
+ε aceita
+ab aceita
+ababab aceita
+a rejeita
+aba rejeita
+ba rejeita
+
+ER a+b
+a aceita
+b aceita
+ab rejeita
+aa rejeita
+ε rejeita
+
+ER (a+b)*abb
+abb aceita
+aabb aceita
+babb aceita
+ababb aceita
+ab rejeita
+abba rejeita
+bb rejeita
+
+# ε dentro da ER, digitado como e
+ER a(b+e)a
+aa aceita
+aba aceita
+abba rejeita
+a rejeita
+ε rejeita
+
+# ε como símbolo, estrela dupla e precedência (estrela > concatenação > união)
+ER aεb
+ab aceita
+a rejeita
+b rejeita
+
+ER a**
+ε aceita
+a aceita
+aaa aceita
+b rejeita
+
+ER ab+ba*
+ab aceita
+b aceita
+ba aceita
+baaa aceita
+a rejeita
+abaa rejeita
+abb rejeita
+
+ER (a*b*)*
+ε aceita
+ab aceita
+ba aceita
+abab aceita
+bbbaaa aceita
+c rejeita

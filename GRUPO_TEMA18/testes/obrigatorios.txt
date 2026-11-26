@@ -1,0 +1,9 @@
+# Palavras obrigatórias do TEMA 18 — ER (a+b)*b
+ER (a+b)*b
+b aceita
+ab aceita
+aab aceita
+abb aceita
+ba rejeita
+a rejeita
+ε rejeita

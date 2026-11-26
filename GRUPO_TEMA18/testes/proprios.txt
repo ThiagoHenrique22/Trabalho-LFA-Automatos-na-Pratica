@@ -1,0 +1,35 @@
+# Palavras próprias — ER (a+b)*b  (linguagem: palavras de {a,b}* que terminam em b)
+ER (a+b)*b
+
+# ---- 12 que devem ser ACEITAS ----
+# um símbolo a mais que a menor palavra aceita (b)
+bb aceita
+bbb aceita
+# um a antes do b final, e variações de ordem
+bbbbbb aceita
+bab aceita
+abab aceita
+baab aceita
+aaab aceita
+abbb aceita
+bbab aceita
+aabb aceita
+# palavras longas
+aaaaaaab aceita
+ababababb aceita
+
+# ---- 12 que devem ser REJEITADAS ----
+# terminam em a (um símbolo a menos que uma aceita)
+aa rejeita
+aaa rejeita
+bba rejeita
+aba rejeita
+abaa rejeita
+baba rejeita
+abbba rejeita
+# símbolo fora do alfabeto (mesmo quando o resto estaria certo)
+c rejeita
+bc rejeita
+cb rejeita
+abcb rejeita
+B rejeita
